@@ -37,8 +37,8 @@ html_content = """
 </head>
 <body>
     <div class="container">
-        <h1>Hello, World!</h1>
-        <p>Welcome to our FastAPI application.</p>
+        <h1>Hello, Kutti</h1>
+        <p>My Kutti is the sweetest</p>
     </div>
 </body>
 </html>
